@@ -25,6 +25,14 @@ Bu depo sadece ikili model dosyalarını barındırır, kaynak kod içermez.
   Monolingual Dictionaries at the Leipzig Corpora Collection*, LREC 2012; CC BY 4.0) ve OpenSubtitles
   (OPUS; P. Lison, J. Tiedemann: *OpenSubtitles2016*, LREC 2016; http://www.opensubtitles.org/).
 
+- `en-v1.ngram` — İngilizce sonraki kelime tahmini, kelime tamamlama ve kaydırarak yazma için 2/3/4-gram dil
+  modeli (OBoard ikili biçimi v2: 300 bin kelime, budanmış sayımlar, stupid backoff; bkz. uygulamadaki
+  `NgramModel.ts`, tr-v1.ngram ile aynı format/yöntem). Yalnız sayım istatistikleri içerir, metin içermez.
+  Kaynak metinler: Leipzig Corpora Collection, İngilizce haber (`eng_news_2020_1M`) ve web (`eng-com_web-public_2018_1M`)
+  derlemleri (D. Goldhahn, T. Eckart, U. Quasthoff: *Building Large Monolingual Dictionaries at the Leipzig
+  Corpora Collection*, LREC 2012; CC BY 4.0) ve OpenSubtitles (OPUS; P. Lison, J. Tiedemann: *OpenSubtitles2016*,
+  LREC 2016; http://www.opensubtitles.org/, ilk 3M satır).
+
 ### Parçalar (`lang-packs/parts/`)
 
 Aynı dosyaların 19 MB'lık parçaları (`split -b 19922944 -d -a 2`; `cat *.part* >` ile birleşir, bayt bayt aynı).
