@@ -18,6 +18,13 @@ Bu depo sadece ikili model dosyalarını barındırır, kaynak kod içermez.
   Karşılık gelen kaynak: özgün ağırlıklar (yukarıdaki bağlantı) + bu klasördeki dönüştürme betikleri
   (`pt_extract.py` → `spm_extract.py` → `build_vime_pack.py`).
 
+- `tr-v1.ngram` — Türkçe sonraki kelime tahmini, kelime tamamlama ve kaydırarak yazma için 2/3/4-gram dil
+  modeli (OBoard ikili biçimi v2: 300 bin kelime, budanmış sayımlar, stupid backoff; bkz. uygulamadaki
+  `NgramModel.ts`). Yalnız sayım istatistikleri içerir, metin içermez. Kaynak metinler: Leipzig Corpora
+  Collection, Türkçe haber/web/Vikipedi derlemleri (D. Goldhahn, T. Eckart, U. Quasthoff: *Building Large
+  Monolingual Dictionaries at the Leipzig Corpora Collection*, LREC 2012; CC BY 4.0) ve OpenSubtitles
+  (OPUS; P. Lison, J. Tiedemann: *OpenSubtitles2016*, LREC 2016; http://www.opensubtitles.org/).
+
 ### Parçalar (`lang-packs/parts/`)
 
 Aynı dosyaların 19 MB'lık parçaları (`split -b 19922944 -d -a 2`; `cat *.part* >` ile birleşir, bayt bayt aynı).
