@@ -129,6 +129,17 @@ Bu depo sadece ikili model dosyalarını barındırır, kaynak kod içermez.
   Collection*, LREC 2012; CC BY 4.0) ve OpenSubtitles (OPUS; P. Lison, J. Tiedemann:
   *OpenSubtitles2016*, LREC 2016; http://www.opensubtitles.org/, ilk 3M satir).
 
+- `uk-v1.ngram` -- Ukraynaca sonraki kelime tahmini, kelime tamamlama ve kaydirarak yazma icin
+  2/3/4-gram dil modeli (OBoard ikili bicimi v2: 300 bin kelime, budanmis sayimlar, stupid backoff;
+  bkz. uygulamadaki `NgramModel.ts`, tr-v1.ngram ile ayni format/yontem). Kesme isareti tutuldu
+  (Ukraynacada "п'ять", "об'єкт" gibi gercek bir yazim harfi, Fransizca/Italyancadaki gibi bir
+  ayirma isareti degil). Yalniz sayim istatistikleri icerir, metin icermez. Kaynak metinler:
+  Leipzig Corpora Collection, Ukraynaca haber (`ukr_news_2020_1M`) ve Vikipedi
+  (`ukr_wikipedia_2021_1M`) derlemleri (D. Goldhahn, T. Eckart, U. Quasthoff: *Building Large
+  Monolingual Dictionaries at the Leipzig Corpora Collection*, LREC 2012; CC BY 4.0) ve
+  OpenSubtitles (OPUS; P. Lison, J. Tiedemann: *OpenSubtitles2016*, LREC 2016;
+  http://www.opensubtitles.org/, tum korpus ~1.26M satir).
+
 ### Parçalar (`lang-packs/parts/`)
 
 Aynı dosyaların 19 MB'lık parçaları (`split -b 19922944 -d -a 2`; `cat *.part* >` ile birleşir, bayt bayt aynı).
