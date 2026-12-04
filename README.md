@@ -140,6 +140,25 @@ Bu depo sadece ikili model dosyalarını barındırır, kaynak kod içermez.
   OpenSubtitles (OPUS; P. Lison, J. Tiedemann: *OpenSubtitles2016*, LREC 2016;
   http://www.opensubtitles.org/, tum korpus ~1.26M satir).
 
+- `ko-v1.ngram` — Korece sonraki kelime tahmini ve kelime tamamlama için 2/3/4-gram dil modeli (OBoard
+  ikili biçimi v2: 300 bin kelime (eojeol), budanmış sayımlar, stupid backoff; bkz. uygulamadaki
+  `NgramModel.ts`). Kelimeler jamo'ya ayrıştırılmış "anahtar" biçiminde saklanır (안녕 → ㅇㅏㄴㄴㅕㅇ;
+  bkz. `ScriptKeyCodec.ts`), böylece yazılırken ekrandaki yarım hece de önek sayılır. Yalnız sayım
+  istatistikleri içerir, metin içermez. Kaynak metinler: Leipzig Corpora Collection, Korece haber
+  (`kor_news_2019/2020/2022_1M`, `kor_newscrawl_2015/2016_1M`) ve Vikipedi (`kor_wikipedia_2016/2021_1M`)
+  derlemleri (D. Goldhahn, T. Eckart, U. Quasthoff: *Building Large Monolingual Dictionaries at the Leipzig
+  Corpora Collection*, LREC 2012; CC BY 4.0) ve OpenSubtitles (OPUS; P. Lison, J. Tiedemann:
+  *OpenSubtitles2016*, LREC 2016; http://www.opensubtitles.org/). Tatoeba Korece cümleleri test için
+  eğitimden çıkarıldı.
+
+- `am-v1.ngram` — Amharca sonraki kelime tahmini ve kelime tamamlama için 2/3/4-gram dil modeli (OBoard
+  ikili biçimi v2: 300 bin kelime, budanmış sayımlar, stupid backoff). Kelimeler fidel heceleri yalın
+  ünsüz + biçim rakamı olarak ayrıştırılmış "anahtar" biçiminde saklanır (ሰላም → ስ0ል3ም; bkz.
+  `ScriptKeyCodec.ts`). Yalnız sayım istatistikleri içerir, metin içermez. Kaynak metinler: Leipzig
+  Corpora Collection (`amh_community_2017`, `amh_wikipedia_2016_30K`, `amh_wikipedia_2021_30K`; CC BY 4.0)
+  ve CC-100 Amharca (A. Conneau ve ark., *Unsupervised Cross-lingual Representation Learning at Scale*,
+  ACL 2020; G. Wenzek ve ark., *CCNet*, LREC 2020; Common Crawl kullanım koşullarına tabi).
+
 ### Parçalar (`lang-packs/parts/`)
 
 Aynı dosyaların 19 MB'lık parçaları (`split -b 19922944 -d -a 2`; `cat *.part* >` ile birleşir, bayt bayt aynı).
