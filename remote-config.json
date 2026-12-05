@@ -1,4 +1,4 @@
 {
-  "layoutsOff": ["am-fidel2"],
+  "layoutsOff": ["am-phonetic", "am-fidel", "am-fidel2"],
   "voice": 1
 }
