@@ -173,3 +173,12 @@ Bu depo sadece ikili model dosyalarını barındırır, kaynak kod içermez.
 Aynı dosyaların 19 MB'lık parçaları (`split -b 19922944 -d -a 2`; `cat *.part* >` ile birleşir, bayt bayt aynı).
 GitHub'a erişilemeyen yerlerde (ör. Çin) uygulama bunları jsDelivr üzerinden indirir; jsDelivr tek dosyada
 20 MB üstünü vermiyor.
+
+## Sesli yazma: Lehçe (`voice-models-v1` sürümünde `pl-*`)
+
+- `pl-encoder.int8.onnx`, `pl-decoder.int8.onnx`, `pl-joiner.int8.onnx`, `pl-tokens.txt` — NVIDIA NeMo FastConformer
+  Hybrid Large (be, de, en, es, fr, hr, it, pl, ru, uk), akışsız. ONNX dışa aktarımı:
+  [k2-fsa/sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx/releases/tag/asr-models)
+  (`sherpa-onnx-nemo-fast-conformer-transducer-be-de-en-es-fr-hr-it-pl-ru-uk-20k-int8`), dosyalar değiştirilmedi.
+  Model NVIDIA'nın [NGC kullanım koşullarına](https://ngc.nvidia.com/legal/terms) tabidir.
+- `pl-silero_vad.onnx` — [Silero VAD](https://github.com/snakers4/silero-vad), MIT.
