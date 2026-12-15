@@ -167,6 +167,11 @@ Bu depo sadece ikili model dosyalarını barındırır, kaynak kod içermez.
   Monolingual Dictionaries at the Leipzig Corpora Collection*, LREC 2012; CC BY 4.0) ve OpenSubtitles
   (OPUS; P. Lison, J. Tiedemann: *OpenSubtitles2016*, LREC 2016; http://www.opensubtitles.org/, ilk 15M
   satır). Tatoeba Lehçe test cümleleri eğitimden çıkarıldı.
+- `tl-v1.ngram` — Filipince (Tagalog) sonraki kelime tahmini, kelime tamamlama ve kaydırarak yazma için 2/3/4-gram dil
+  modeli (120 bin kelime, tireli kelimeler tek kelime). Kelime dizisi istatistikleri; kaynaklar: Leipzig Corpora
+  Collection `tgl_community_2017` ve `tgl_wikipedia_2021_100K` (Goldhahn, Eckart, Quasthoff, LREC 2012; CC BY 4.0),
+  OpenSubtitles v2024 (OPUS; Lison, Tiedemann, LREC 2016), Tatoeba (CC BY 2.0 FR). Ölçüm (ayrılmış 3000 Tatoeba
+  cümlesi): NWP@3 %39,2, KSS %51,5.
 
 ### Parçalar (`lang-packs/parts/`)
 
